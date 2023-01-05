@@ -2,6 +2,7 @@ Welcome to the Scratch-Project wiki!
 
 
 
+Testing out diagrams...
 ```mermaid
 graph TD;
     A-->B;
