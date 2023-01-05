@@ -1,6 +1,6 @@
 Welcome to the Scratch-Project wiki!
 
-test link to issues: [[#1]]
+test link to issues: #1
 
 Testing out diagrams...
 ```mermaid
