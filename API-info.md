@@ -1,21 +1,4 @@
 
-`add API code here`
-
-
-## see what's out there
-
-IMDB and Rotten Tomatoes are out
-
-Two that work:
-require getting title, then query again with returned ID
-
-* [Online Movie Database](https://rapidapi.com/apidojo/api/online-movie-database/)
- - immedimage, lots of data, 500 a month free
- - Noah's going in for the $10 a month 10,000
-* [MDBList](https://rapidapi.com/linaspurinis/api/mdblist)
-
-
-https://apidojo.net/terms/
 
 **Axios:**
 ```
@@ -53,6 +36,23 @@ fetch('https://online-movie-database.p.rapidapi.com/title/find?q=tt0944947', opt
 	.catch(err => console.error(err));
 
 ```
+
+----
+## Research: see what's out there
+
+IMDB and Rotten Tomatoes are out
+
+Two that work:
+require getting title, then query again with returned ID
+
+* [Online Movie Database](https://rapidapi.com/apidojo/api/online-movie-database/)
+ - immedimage, lots of data, 500 a month free
+ - Noah's going in for the $10 a month 10,000
+* [MDBList](https://rapidapi.com/linaspurinis/api/mdblist)
+
+
+https://apidojo.net/terms/
+
 
 ----
 What we need:
