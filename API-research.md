@@ -17,6 +17,39 @@ require getting title, then query again with returned ID
 
 https://apidojo.net/terms/
 
+**Axios:**
+const axios = require("axios");
+
+const options = {
+  method: 'GET',
+  url: 'https://online-movie-database.p.rapidapi.com/title/find',
+  params: {q: 'tt0944947'},
+  headers: {
+    'X-RapidAPI-Key': '254a2ed010msh9089e065fc76542p1ab1cfjsn91b42fac04d9',
+    'X-RapidAPI-Host': 'online-movie-database.p.rapidapi.com'
+  }
+};
+
+axios.request(options).then(function (response) {
+	console.log(response.data);
+}).catch(function (error) {
+	console.error(error);
+});
+
+**Fetch:**
+const options = {
+	method: 'GET',
+	headers: {
+		'X-RapidAPI-Key': '254a2ed010msh9089e065fc76542p1ab1cfjsn91b42fac04d9',
+		'X-RapidAPI-Host': 'online-movie-database.p.rapidapi.com'
+	}
+};
+
+fetch('https://online-movie-database.p.rapidapi.com/title/find?q=tt0944947', options)
+	.then(response => response.json())
+	.then(response => console.log(response))
+	.catch(err => console.error(err));
+
 
 ----
 What we need:
