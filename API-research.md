@@ -38,6 +38,7 @@ axios.request(options).then(function (response) {
 });
 ```
 **Fetch:**
+```
 const options = {
 	method: 'GET',
 	headers: {
@@ -51,6 +52,7 @@ fetch('https://online-movie-database.p.rapidapi.com/title/find?q=tt0944947', opt
 	.then(response => console.log(response))
 	.catch(err => console.error(err));
 
+```
 
 ----
 What we need:
