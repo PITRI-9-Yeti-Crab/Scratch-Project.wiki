@@ -38,7 +38,7 @@ fetch('https://online-movie-database.p.rapidapi.com/title/find?q=tt0944947', opt
 ```
 
 ----
-## Research: see what's out there
+## Research
 
 IMDB and Rotten Tomatoes are out
 
