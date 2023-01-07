@@ -1,4 +1,6 @@
 
+## Zoom Room: 
+https://share.codesmith.io/PTRImid8
 
 
 ## User Story Example:
@@ -18,12 +20,3 @@ Link story
 Link story 
 
 
-
-## Testing out diagrams...
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
