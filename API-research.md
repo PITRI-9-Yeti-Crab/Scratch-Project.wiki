@@ -18,6 +18,7 @@ require getting title, then query again with returned ID
 https://apidojo.net/terms/
 
 **Axios:**
+```
 const axios = require("axios");
 
 const options = {
@@ -35,7 +36,7 @@ axios.request(options).then(function (response) {
 }).catch(function (error) {
 	console.error(error);
 });
-
+```
 **Fetch:**
 const options = {
 	method: 'GET',
