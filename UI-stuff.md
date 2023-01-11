@@ -1,7 +1,8 @@
 Milestone: functioning search and results (dummy data), stretch: individual movie display
 
+----
 
-
+## Main Routes/Views
 
 **Home**
 
