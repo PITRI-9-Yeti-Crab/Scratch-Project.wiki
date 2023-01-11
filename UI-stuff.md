@@ -19,6 +19,10 @@ how about putting it all in a modal?
 **(possible) local data search**
 saved movies, lists, notes, friends
 
+----
+Noah sketch:
+
+![scratch_ui_noah](https://user-images.githubusercontent.com/47950704/211738629-d00c9e8e-6afe-49e8-af25-b78a8a559df7.png)
 
 ----
 ## Elements we need:
@@ -44,7 +48,5 @@ individual movie
 User Account 
 * login
 * change info
-
-![scratch_ui_noah](https://user-images.githubusercontent.com/47950704/211738629-d00c9e8e-6afe-49e8-af25-b78a8a559df7.png)
 
 
