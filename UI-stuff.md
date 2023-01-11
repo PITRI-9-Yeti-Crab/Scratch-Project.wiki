@@ -1,7 +1,25 @@
-
 Milestone: functioning search and results (dummy data), stretch: individual movie display
 
 
+
+
+**Home**
+
+defaults login/signup
+
+**Dash**
+
+default to Your Movies
+
+**API Search **
+
+how about putting it all in a modal?
+
+**(possible) local data search**
+saved movies, lists, notes, friends
+
+
+----
 ## Elements we need:
 
 * Search
