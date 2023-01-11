@@ -1,5 +1,7 @@
 ## Online Movie Database API
 
+NOTE: these calls are for "tt0944947" (Game of Thrones)
+
 **Axios:**
 ```
 const axios = require("axios");
