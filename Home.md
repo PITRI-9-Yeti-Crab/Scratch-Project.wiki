@@ -7,16 +7,16 @@ https://share.codesmith.io/PTRImid8
 
 **Description**
 
-As a *persona* I want *something* so I can obtain *result* (describe what you expect as a result, this is a broad expectation*
+> As a *persona* I want *something* so I can obtain *result* (describe what you broadly expect as a result)
 
 **Acceptance criteria**
 
-Add any expectation that MUST be satisfied before considering this epic closed
+> Add any expectation that must be satisfied before considering this epic closed
 
 **Required**
-Link story 
+Link to story 
 
 **Optional**
-Link story 
+Link to story 
 
 
