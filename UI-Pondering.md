@@ -8,7 +8,7 @@ defaults login/signup
 default to Your Movies
 
 
-API Search 
-
+## API Search 
+how about putting it all in a modal?
 
 possible - our data search
