@@ -6,18 +6,26 @@ Milestone: functioning search and results (dummy data), stretch: individual movi
 
 **Home**
 
-defaults login/signup
+defaults to login/signup
+
 
 **Dash**
+- defaults to _Your Movies_ list
+- if multiple lists: defaults to list of lists
 
-default to Your Movies
+**List**
 
-**API Search **
+**Search: API **
+(how about putting it all in a modal?)
+- list of search results
+- individual result can be selected (checkbox. fancy: click to highlight/unhighlight line
+- (_how to display more info? cant modal a modal_)
+- "Add to List" button 
 
-how about putting it all in a modal?
 
-**(possible) local data search**
+**(possible)Search: local data**
 saved movies, lists, notes, friends
+
 
 ----
 Noah sketch:
