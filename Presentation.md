@@ -10,7 +10,7 @@ MC: **Noah**
 
 - Tell us the most interesting technical challenge you solved in the process of building your project
 
-**Jeff** hypes solutions:
+**Jeff:** hypes solutions:
 
 react bootstrap
 axios 
@@ -29,6 +29,9 @@ the little things
 postgres angry about camel case - use underscores!
 
 GitHub - we were mostly good, but small glitches can eat a lot of time
+
+Scope - did not get any sharing or social features, and that is Okay!
+
 
 
 Stretch features:
