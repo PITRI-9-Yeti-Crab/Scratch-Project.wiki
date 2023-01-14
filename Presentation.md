@@ -1,16 +1,16 @@
 
 - Introduce yourselves 
-Noah MC
+MC: **Noah** 
 
 - Describe the problem you are trying to solve and the solution you came up with
-Jason
+**Jason**
 
 - Demo your solution (no matter how close to your ideal solution it is)
-Noah
+**Noah**
 
 - Tell us the most interesting technical challenge you solved in the process of building your project
 
-Jeff hypes solutions:
+**Jeff** hypes solutions:
 
 react bootstrap
 axios 
@@ -20,7 +20,7 @@ Passport
 virtual tables and nested queries to conditionally save data
 
 
-Pengbo Complains about challenges: 
+**Pengbo** Complains about challenges: 
 
 querying SQL  
 keeping track of props and state in a flurry of components
